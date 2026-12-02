@@ -190,3 +190,5 @@ The regression analysis revealed that sales explain approximately 22.95% of prof
 - Power BI dashboard (where applicable)
 
 **Skills:** Microsoft Excel | Data Cleaning | Data Analysis | PivotTables | PivotCharts | Regression Analysis | Power BI
+
+I am open to collaborate in data entry, data analysis, statistical analysis, and visualisation of projects. You can reach me via email [johnsoneka01@gmail.com]
