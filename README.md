@@ -1,4 +1,7 @@
 # SUPERSTORE-SALES-AND-PROFITABILITY-ANALYSIS
+
+<img width="192" height="128" alt="superstore img" src="https://github.com/user-attachments/assets/03f35239-7113-44ad-a94f-5a125a7fa632" />
+
 ## Project Overview
 This project analyzes Superstore sales data to evaluate sales performance, profitability, customer behaviour, product performance, and shipping operations.
 
@@ -185,8 +188,5 @@ The regression analysis revealed that sales explain approximately 22.95% of prof
 - Regression analysis
 - Business insights and recommendations
 - Power BI dashboard (where applicable)
-
-## Author
-**Aspiring Data Analyst**
 
 **Skills:** Microsoft Excel | Data Cleaning | Data Analysis | PivotTables | PivotCharts | Regression Analysis | Power BI
